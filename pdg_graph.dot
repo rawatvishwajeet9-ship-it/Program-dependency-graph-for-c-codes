@@ -1,0 +1,28 @@
+digraph PDG {
+rankdir=TB;
+splines=polyline;
+nodesep=0.6;
+ranksep=0.7 equally;
+fontname="Helvetica";
+node [shape=box, style="rounded,filled", fillcolor="#EAF4FF", color="#1F78B4", fontname="Helvetica", fontsize=10, width=3];
+edge [fontname="Helvetica", fontsize=9, arrowsize=0.7];
+L0 [label="Line 1:\n#include <stdio.h>"];
+L1 [label="Line 2:\nint main() {"];
+L2 [label="Line 3:\n    int n, i, flag = 0;"];
+L3 [label="Line 4:\n    printf(\"Enter a number: \");"];
+L4 [label="Line 5:\n    scanf(\"%d\", &n);"];
+L5 [label="Line 6:\n    for(i = 1; i <= n; i++) {"];
+L6 [label="Line 7:\n        if(n % i == 0) {"];
+L7 [label="Line 8:\n            flag++;}}"];
+L8 [label="Line 9:\n    if(flag == 2)"];
+L9 [label="Line 10:\n        printf(\"Prime Number\");"];
+L10 [label="Line 11:\n    else"];
+L11 [label="Line 12:\n        printf(\"Not a Prime Number\");"];
+L12 [label="Line 13:\n    return 0;}"];
+L5 -> L6 [color="#888888", penwidth=1.5, label="T"];
+L6 -> L7 [color="#888888", penwidth=1.5, label="T"];
+L6 -> L7 [color="#888888", penwidth=1.2];
+L6 -> L8 [color="#888888", penwidth=1.5, label="F"];
+L8 -> L9 [color="#888888", penwidth=1.5, label="T"];
+L10 -> L11 [color="#888888", penwidth=1.5, label="T"];
+}

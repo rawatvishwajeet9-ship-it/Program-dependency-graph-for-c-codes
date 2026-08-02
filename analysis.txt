@@ -1,0 +1,147 @@
+
+========== CONTROL DEPENDENCY ANALYSIS ==========
+
+No control dependency found.
+
+========== CONTROL DEPENDENCY ANALYSIS ==========
+
+Line 7 has a FOR loop.
+Line 8 depends on Line 7 (FOR loop)
+
+Line 8 has an IF condition.
+Line 9 depends on Line 8 (IF condition)
+
+Line 12 has an IF condition.
+Line 13 depends on Line 12 (IF condition)
+
+
+=========== DATA DEPENDENCY ===========
+
+flag depends on: constant
+for(i depends on: constant
+i depends on: constant
+if(flag depends on: constant
+
+Final result depends on: if(flag
+
+=========== DATA DEPENDENCY ===========
+
+fact depends on: constant
+for(i depends on: constant
+* depends on: constant
+
+Final result depends on: *
+
+=========== DATA DEPENDENCY ===========
+
+a depends on: constant
+b depends on: constant
+c depends on: constant
+d depends on: constant
+e depends on: constant
+f depends on: constant
+result depends on: constant
+
+Final result depends on: result
+
+========== CONTROL DEPENDENCY ANALYSIS ==========
+
+No control dependency found.
+
+========== CONTROL DEPENDENCY ANALYSIS ==========
+
+Line 7 has a FOR loop.
+Line 8 depends on Line 7 (FOR loop)
+
+Line 8 has an IF condition.
+Line 9 depends on Line 8 (IF condition)
+
+Line 12 has an IF condition.
+Line 13 depends on Line 12 (IF condition)
+
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7
+   -> Line 8 depends on Line 7 (FOR LOOP)
+
+[IF] Line 8
+   -> Line 9 depends on Line 8 (IF TRUE)
+
+[IF] Line 12
+   -> Line 13 depends on Line 12 (IF TRUE)
+
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+No control dependency found.
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 12 -> Line 13
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+No control dependency found.
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+No control dependency found.
+
+================ CONTROL DEPENDENCY ANALYSIS ================
+
+[FOR] Line 7 -> Line 8
+[IF] Line 8 -> Line 9
+[IF] Line 10 -> Line 11
