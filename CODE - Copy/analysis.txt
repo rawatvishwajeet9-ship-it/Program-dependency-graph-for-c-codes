@@ -1,0 +1,39 @@
+
+============================================================
+CONTROL DEPENDENCY ANALYSIS
+============================================================
+
+[IF] LINE 11 CONTROLS LINE 12
+[IF] LINE 13 CONTROLS LINE 14
+
+============================================================
+CONTROL DEPENDENCY ANALYSIS
+============================================================
+
+[IF] LINE 6 CONTROLS LINE 7
+[IF] LINE 8 CONTROLS LINE 9
+[IF] LINE 10 CONTROLS LINE 11
+
+============================================================
+CONTROL DEPENDENCY ANALYSIS
+============================================================
+
+[IF] LINE 6 CONTROLS LINE 7
+[IF] LINE 8 CONTROLS LINE 9
+[IF] LINE 10 CONTROLS LINE 11
+
+============================================================
+CONTROL DEPENDENCY ANALYSIS
+============================================================
+
+[IF] LINE 6 CONTROLS LINE 7
+[IF] LINE 8 CONTROLS LINE 9
+[IF] LINE 10 CONTROLS LINE 11
+
+============================================================
+CONTROL DEPENDENCY ANALYSIS
+============================================================
+
+[IF] LINE 6 CONTROLS LINE 7
+[IF] LINE 8 CONTROLS LINE 9
+[IF] LINE 10 CONTROLS LINE 11
